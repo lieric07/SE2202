@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Explorer</title>
+    <link href="styles.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+    <h1 id="page-title">Course Explorer</h1>
+
+    <div id="load-area">
+        <h2>Load Courses (JSON)</h2>
+        <form id="load-form">
+            <input type="file" id="file-input">
+        </form>
+        <p id="status-message"></p>
+    </div>
+
+    <div id="controls-area">
+        <h2>Sort and Filter</h2>
+        <form id="controls-form">
+            <label for="department-filter">Department:</label>
+            <select id="department-filter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="level-filter">Level:</label>
+            <select id="level-filter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="credits-filter">Credits:</label>
+            <select id="credits-filter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="instructor-filter">Instructor:</label>
+            <select id="instructor-filter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="sort-select">Sort By:</label>
+            <select id="sort-select">
+                <option value="none">None</option>
+                <option value="id-ascending">ID (A–Z)</option>
+                <option value="id-descending">ID (Z–A)</option>
+                <option value="title-ascending">Title (A–Z)</option>
+                <option value="title-descending">Title (Z–A)</option>
+                <option value="semester-ascending">Semester (Earliest first)</option>
+                <option value="semester-descending">Semester (Latest first)</option>
+            </select>
+        </form>
+        <p id="result-count"></p>
+    </div>
+
+    <div id="course-list-area">
+        <ul id="course-list">
+            <li class="placeholder">Upload a JSON file to see courses.</li>
+        </ul>
+    </div>
+
+    <div id="course-details-area">
+        <div id="course-details">
+            <p class="placeholder">Select a course to see its details.</p>
+        </div>
+    </div>
+
+    <script src="course.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
